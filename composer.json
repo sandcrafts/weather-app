@@ -1,0 +1,18 @@
+{
+    "name": "sandeepbhattarai/weather-app",
+    "description": "Our first php application",
+    "require": {
+        "guzzlehttp/guzzle": "^7.10"
+    },
+    "autoload": {
+        "psr-4": {
+            "Sandeepbhattarai\\WeatherApp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Sandeep Bhattarai",
+            "email": "sandeep.bhattarai@bigtincan.com"
+        }
+    ]
+}

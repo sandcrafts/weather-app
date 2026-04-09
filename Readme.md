@@ -8,6 +8,12 @@ It uses https://openweathermap.org/ to get the weather by city.
 ### Requirement:
 It requires a valid api key generated from https://openweathermap.org/
 
+### Setup
+Install dependencies:
+
+```composer install```
+
+
 ### Usage
 
 ``php weather.php Sydney``

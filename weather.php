@@ -32,4 +32,3 @@ echo "City: " . $weather['city'] . "\n";
 echo "Temperature: " . $weather['temperature'] . "°C\n";
 echo "Description: " . $weather['description'] . "\n";
 echo "Humidity: " . $weather['humidity'] . "\n";
-var_dump($weather);
